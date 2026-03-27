@@ -1,0 +1,208 @@
+import '../models/product.dart';
+
+final List<Product> dummyProducts = [
+  const Product(
+    id: 'p1',
+    name: 'iPhone 15 Pro',
+    description:
+        'Apple iPhone 15 Pro, A17 Pro çipli, 256GB depolama alanı, titanium tasarım ve gelişmiş kamera sistemiyle en iyi iPhone deneyimi.',
+    price: 64999.99,
+    imageUrl: 'https://picsum.photos/seed/iphone15/400/400',
+    category: 'Telefon',
+    features: [
+      'A17 Pro Çip',
+      '256GB Depolama',
+      '48MP Ana Kamera',
+      'Titanium Tasarım',
+      'USB-C Bağlantı',
+      'Dynamic Island',
+    ],
+  ),
+  const Product(
+    id: 'p2',
+    name: 'Samsung Galaxy S24 Ultra',
+    description:
+        'Samsung Galaxy S24 Ultra, Galaxy AI özellikleriyle donatılmış, S Pen destekli, 200MP kameralı amiral gemisi telefon.',
+    price: 54999.99,
+    imageUrl: 'https://picsum.photos/seed/galaxys24/400/400',
+    category: 'Telefon',
+    features: [
+      'Snapdragon 8 Gen 3',
+      '512GB Depolama',
+      '200MP Kamera',
+      'S Pen Desteği',
+      'Galaxy AI',
+      'Titan Çerçeve',
+    ],
+  ),
+  const Product(
+    id: 'p3',
+    name: 'MacBook Air M3',
+    description:
+        'Apple MacBook Air M3 çipli, 15 inç Liquid Retina ekran, 18 saate kadar pil ömrü sunan ultra ince dizüstü bilgisayar.',
+    price: 49999.99,
+    imageUrl: 'https://picsum.photos/seed/macbookair/400/400',
+    category: 'Laptop',
+    features: [
+      'Apple M3 Çip',
+      '8GB RAM',
+      '256GB SSD',
+      '15.3" Liquid Retina',
+      '18 Saat Pil',
+      'MagSafe Şarj',
+    ],
+  ),
+  const Product(
+    id: 'p4',
+    name: 'iPad Pro M4',
+    description:
+        'Apple iPad Pro M4, Ultra Retina XDR ekran, Apple Pencil Pro desteği. Bir tablettten çok daha fazlası.',
+    price: 42999.99,
+    imageUrl: 'https://picsum.photos/seed/ipadpro/400/400',
+    category: 'Tablet',
+    features: [
+      'Apple M4 Çip',
+      '11" Ultra Retina XDR',
+      'Apple Pencil Pro',
+      'Thunderbolt / USB4',
+      'Face ID',
+      'Wi-Fi 6E',
+    ],
+  ),
+  const Product(
+    id: 'p5',
+    name: 'AirPods Pro 2',
+    description:
+        'Apple AirPods Pro 2, USB-C şarj, aktif gürültü engelleme, uyarlanabilir ses ve kişiselleştirilmiş mekansal ses.',
+    price: 8999.99,
+    imageUrl: 'https://picsum.photos/seed/airpodspro/400/400',
+    category: 'Kulaklık',
+    features: [
+      'H2 Çip',
+      'Aktif Gürültü Engelleme',
+      'Uyarlanabilir Ses',
+      'Mekansal Ses',
+      'USB-C Şarj',
+      'IPX4 Su Dirençli',
+    ],
+  ),
+  const Product(
+    id: 'p6',
+    name: 'Sony WH-1000XM5',
+    description:
+        'Sony WH-1000XM5, sektöründe lider gürültü engelleme teknolojisi, 30 saate kadar pil ömrü, kristal netliğinde ses.',
+    price: 12999.99,
+    imageUrl: 'https://picsum.photos/seed/sonywh/400/400',
+    category: 'Kulaklık',
+    features: [
+      'HD Gürültü Engelleme',
+      '30 Saat Pil',
+      'LDAC Codec',
+      'Çoklu Bağlantı',
+      'Dokunmatik Kontrol',
+      'Speak-to-Chat',
+    ],
+  ),
+  const Product(
+    id: 'p7',
+    name: 'Dell XPS 15',
+    description:
+        'Dell XPS 15, 3.5K OLED InfinityEdge ekran, Intel Core i7-13700H, NVIDIA GeForce RTX 4060 ekran kartı.',
+    price: 55999.99,
+    imageUrl: 'https://picsum.photos/seed/dellxps/400/400',
+    category: 'Laptop',
+    features: [
+      'Intel Core i7-13700H',
+      '16GB RAM',
+      '512GB SSD',
+      '3.5K OLED Ekran',
+      'RTX 4060',
+      'Thunderbolt 4',
+    ],
+  ),
+  const Product(
+    id: 'p8',
+    name: 'Apple Watch Ultra 2',
+    description:
+        'Apple Watch Ultra 2, 49mm titanium kasa, çift frekanslı GPS, 36 saate kadar pil ömrü sunan en dayanıklı Apple Watch.',
+    price: 27999.99,
+    imageUrl: 'https://picsum.photos/seed/watchultra/400/400',
+    category: 'Akıllı Saat',
+    features: [
+      'S9 SiP Çip',
+      '49mm Titanium Kasa',
+      'Çift Frekanslı GPS',
+      '36 Saat Pil',
+      '3000 nit Ekran',
+      'EN13319 Dalış',
+    ],
+  ),
+  const Product(
+    id: 'p9',
+    name: 'Samsung Galaxy Tab S9',
+    description:
+        'Samsung Galaxy Tab S9, Dynamic AMOLED 2X ekran, Snapdragon 8 Gen 2, S Pen dahil, IP68 su ve toz dirençli.',
+    price: 28999.99,
+    imageUrl: 'https://picsum.photos/seed/tabs9/400/400',
+    category: 'Tablet',
+    features: [
+      'Snapdragon 8 Gen 2',
+      '11" Dynamic AMOLED 2X',
+      '8GB RAM',
+      'S Pen Dahil',
+      'IP68 Dayanıklılık',
+      'DeX Modu',
+    ],
+  ),
+  const Product(
+    id: 'p10',
+    name: 'JBL Charge 5',
+    description:
+        'JBL Charge 5, güçlü JBL Pro Sound, IP67 su geçirmez, 20 saate kadar pil ömrü sunan taşınabilir Bluetooth hoparlör.',
+    price: 4999.99,
+    imageUrl: 'https://picsum.photos/seed/jblcharge/400/400',
+    category: 'Hoparlör',
+    features: [
+      'JBL Pro Sound',
+      'IP67 Su Geçirmez',
+      '20 Saat Pil',
+      'Powerbank Özelliği',
+      'PartyBoost',
+      'Bluetooth 5.1',
+    ],
+  ),
+  const Product(
+    id: 'p11',
+    name: 'Logitech MX Master 3S',
+    description:
+        'Logitech MX Master 3S, sessiz tıklama, 8K DPI sensör, MagSpeed kaydırma tekerleği, ergonomik tasarımlı kablosuz fare.',
+    price: 3499.99,
+    imageUrl: 'https://picsum.photos/seed/mxmaster/400/400',
+    category: 'Aksesuar',
+    features: [
+      '8K DPI Sensör',
+      'Sessiz Tıklama',
+      'MagSpeed Kaydırma',
+      'USB-C Şarj',
+      '3 Cihaz Bağlantı',
+      '70 Gün Pil',
+    ],
+  ),
+  const Product(
+    id: 'p12',
+    name: 'Samsung 55" OLED 4K TV',
+    description:
+        'Samsung 55 inç OLED 4K Smart TV, Neural Quantum İşlemci, Dolby Atmos ses, Gaming Hub ve SmartThings desteği.',
+    price: 39999.99,
+    imageUrl: 'https://picsum.photos/seed/samsungtv/400/400',
+    category: 'TV',
+    features: [
+      'OLED 4K Ekran',
+      'Neural Quantum İşlemci',
+      'Dolby Atmos',
+      '120Hz Yenileme',
+      'Gaming Hub',
+      'SmartThings',
+    ],
+  ),
+];
